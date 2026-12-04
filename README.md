@@ -27,7 +27,7 @@ condition-specific cumulative-incidence estimates, accounting for competing deat
 
 ## Overview
 
-CRESCENT uses primary-care diagnosis histories and recruitment covariates to estimate the probability of a **first recorded primary-care diagnosis before death** for 58 long-term conditions from the [InflAIM framework](https://github.com/Inflaim-Study/Inflaim-LTC-code-list). Of the 60 prespecified conditions, two had fewer than 100 training cases and were not fitted.
+CRESCENT uses primary-care diagnosis histories and recruitment covariates to estimate the probability of a **first recorded primary-care diagnosis before death** for 58 long-term conditions from the [InflAIM's conditions list](https://github.com/Inflaim-Study/Inflaim-LTC-code-list). Of the 60 prespecified conditions, two had fewer than 100 training cases and were not fitted.
 
 We developed and evaluated the model in 229,950 UK Biobank participants with linked primary-care records, split by assessment centre into training (161,020), validation (22,962) and held-out test (45,968) sets. Predictors are fixed at recruitment, and follow-up starts six months later for participants who are alive, still under observation and free of the condition. Death is treated as a competing event.
 
