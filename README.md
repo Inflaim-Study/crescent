@@ -69,7 +69,7 @@ python run_crescent.py                                  # full pipeline
 python run_crescent.py --stages 1-4                     # stop after training
 ```
 
-Running the model needs approved UK Biobank access and the prepared `train.csv`, `val.csv` and `test.csv` files built with `data_preparation/`. The paper used Python 3.11.4, PyTorch 2.6.0 and CUDA 12.4 on a single GPU. The pipeline trains the model, selects the checkpoint by validation loss, evaluates the held-out test set and computes 200-resample participant bootstrap intervals. Run the stages through `run_crescent.py` rather than importing them, because they share one Python session like notebook cells. Input fields and settings are described in [docs/model.md](docs/model.md).
+Running the model needs approved UK Biobank access. We used Python 3.11.4, PyTorch 2.6.0 and CUDA 12.4. The pipeline trains the model, selects the checkpoint by validation loss, evaluates the held-out test set and computes 2000-resample participant bootstrap intervals. Run the stages through `run_crescent.py` rather than importing them, because they share one Python session like notebook cells. Input fields and settings are described in [docs/model.md](docs/model.md).
 
 Outputs are derived from UK Biobank data, so keep them in approved storage.
 
