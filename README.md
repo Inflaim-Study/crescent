@@ -27,7 +27,7 @@ condition-specific cumulative-incidence estimates, accounting for competing deat
 
 ## Overview
 
-CRESCENT uses primary-care diagnosis histories and recruitment covariates to estimate the probability of a **first recorded primary-care diagnosis before death** for 58 long-term conditions from the [InflAIM framework](https://github.com/Inflaim-Study/Inflaim-LTC-code-list). Of the 60 prespecified conditions, two had fewer than 100 training cases and were not fitted.
+CRESCENT uses primary-care diagnosis histories and recruitment covariates to estimate the probability of a **first recorded primary-care diagnosis before death** for 58 long-term conditions from the [InflAIM's conditions list](https://github.com/Inflaim-Study/Inflaim-LTC-code-list). Of the 60 prespecified conditions, two had fewer than 100 training cases and were not fitted.
 
 We developed and evaluated the model in 229,950 UK Biobank participants with linked primary-care records, split by assessment centre into training (161,020), validation (22,962) and held-out test (45,968) sets. Predictors are fixed at recruitment, and follow-up starts six months later for participants who are alive, still under observation and free of the condition. Death is treated as a competing event.
 
@@ -45,7 +45,7 @@ We primarily evaluated **two- and five-year risks** (months 6–30 and 6–66 af
 ```
 crescent/            CRESCENT model and training (paper §2.4–2.5)
 evaluation/          Test metrics and bootstrap confidence intervals (§2.7, Figs. 2–3)
-comparators/         The eight comparator models (§2.6, Fig. 2)
+comparators/         The nine comparator models (§2.6, Fig. 2)
 explainability/      Shapley, accumulated local effects and diagnosis-removal analyses (§2.9, Figs. 4–5)
 supplementary/       Hyperparameter screen, history sensitivity and scaling (§2.8, Figs. S2–S4)
 data_preparation/    Builds the prepared splits from UK Biobank records (§2.1–2.3)
@@ -54,7 +54,7 @@ docs/                Model details, input format and comparator descriptions
 run_crescent.py      Runs the CRESCENT pipeline
 ```
 
-The comparators are penalised Cox, XGBoost, SurvTRACE-aligned, Dynamic-DeepHit-inspired, MOTOR, Delphi-2M-inspired, frozen Gemma 4 E4B and CRESCENT-PT. The plotting code runs on your own evaluation outputs.
+The comparators are penalised Cox, XGBoost, SurvTRACE-aligned, Dynamic-DeepHit-inspired, MOTOR, Delphi-2M-inspired, frozen Gemma 4 E4B, CRESCENT-PT and SurvivEHR-SFT. The plotting code runs on your own evaluation outputs.
 
 ## Getting started
 
