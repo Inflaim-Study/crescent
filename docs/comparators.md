@@ -26,5 +26,8 @@ Cached final-layer states of a frozen Gemma 4 E4B encoder over structured text h
 ## CRESCENT-PT (`comparators/crescent_pt/`)
 CRESCENT pretrained on time to the first subsequent diagnosis or death at training-partition cutpoints, then transferred to the fixed-recruitment task (§2.6.8).
 
+## SurvivEHR-SFT (`comparators/survivehr_sft/`)
+Causal Transformer adapted from SurvivEHR (Gadd et al., 2026), trained from scratch without pretraining; the index token's representation feeds condition-specific piecewise-constant intensities and a death intensity; the generative next-event objective is omitted (§2.6).
+
 ## Interpretation
-These are local implementations adapted to a common cohort, eligibility rules and evaluation. Results for MOTOR-FT and the Delphi-2M-inspired model describe these local versions, not the released original systems.
+These are local implementations adapted to a common cohort, eligibility rules and evaluation. Results for MOTOR-FT, the Delphi-2M-inspired model and SurvivEHR-SFT describe these local versions, not the released original systems.
